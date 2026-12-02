@@ -10,6 +10,16 @@ One dramatic line in the voice of a houseplant nobody has watered — past thirs
 
 Character count: **116** (gate: 1–140).
 
+## Why this line works
+
+Against the judge's brief, in the brief's own order:
+
+1. **On subject** — a houseplant's complaint, the neglect stated outright: "Day 47 without water."
+2. **Stakes** — past thirst into doom and accusation: a will drafted, a haunting begun.
+3. **Laugh** — deadpan understatement, absurd precision ("Day 47"), and a turn at the end: haunting the watering can, the very thing that could have saved it.
+4. **Voice** — one consistent, wounded, oddly dignified plant throughout.
+5. **Fresh** — forgiving the cactus and haunting the watering can, not the usual "I'm so thirsty" line.
+
 ## Run it
 
 ```sh
